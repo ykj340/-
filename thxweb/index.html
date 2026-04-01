@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>张三 | 全栈炼金术士 · 数字游侠</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- 动态背景粒子 -->
+    <div class="particles" id="particles"></div>
+
+    <!-- 导航浮岛 -->
+    <nav class="nav-island">
+        <div class="nav__brand">⚡ 唐华鑫.Dev</div>
+        <ul class="nav__menu">
+            <li><a href="#about" class="nav__link">关于</a></li>
+            <li><a href="#skills" class="nav__link">技能</a></li>
+            <li><a href="#projects" class="nav__link">战绩</a></li>
+            <li><a href="#contact" class="nav__link">召唤</a></li>
+        </ul>
+        <button class="nav__toggle" id="navToggle">☰</button>
+    </nav>
+
+    <!-- 英雄区域：不对称布局 -->
+    <header class="hero">
+        <div class="hero__container">
+            <div class="hero__content">
+                <div class="hero__badge">
+                    <span class="badge__text">🎮 Lv.27 全栈工程师</span>
+                    <span class="badge__status online">在线接单</span>
+                </div>
+                <h1 class="hero__title">
+                    <span class="title__greeting">Hey, 我是</span>
+                    <span class="title__name">唐华鑫</span>
+                </h1>
+                <p class="hero__subtitle">
+                    在 <span class="highlight">0 和 1</span> 的荒野中游牧的代码炼金术士<br>
+                    擅长将咖啡因转化为可运行的魔法 ✨
+                </p>
+                <div class="hero__stats">
+                    <div class="stat__item">
+                        <span class="stat__number">5+</span>
+                        <span class="stat__label">年经验</span>
+                    </div>
+                    <div class="stat__item">
+                        <span class="stat__number">50+</span>
+                        <span class="stat__label">项目交付</span>
+                    </div>
+                    <div class="stat__item">
+                        <span class="stat__number">∞</span>
+                        <span class="stat__label">杯咖啡</span>
+                    </div>
+                </div>
+                <div class="hero__actions">
+                    <a href="#contact" class="btn btn--primary">🚀 发起委托</a>
+                    <a href="#projects" class="btn btn--ghost">👀 查看战绩</a>
+                </div>
+            </div>
+            <div class="hero__visual">
+                <div class="avatar__orbit">
+                    <div class="avatar__ring avatar__ring--1"></div>
+                    <div class="avatar__ring avatar__ring--2"></div>
+                    <div class="avatar__ring avatar__ring--3"></div>
+                    <img src="https://tse4-mm.cn.bing.net/th/id/OIP-C.jFSoHCNoI4O5bCAKwfPdDQHaHR?w=205&h=201&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3
+                    " alt="头像" class="avatar__img">
+                    <div class="avatar__float-icon avatar__float-icon--1">⚛️</div>
+                    <div class="avatar__float-icon avatar__float-icon--2">🔥</div>
+                    <div class="avatar__float-icon avatar__float-icon--3">⚡</div>
+                </div>
+                <div class="hero__terminal">
+                    <div class="terminal__header">
+                        <span class="terminal__dot terminal__dot--red"></span>
+                        <span class="terminal__dot terminal__dot--yellow"></span>
+                        <span class="terminal__dot terminal__dot--green"></span>
+                        <span class="terminal__title">zhangsan@dev:~</span>
+                    </div>
+                    <div class="terminal__body">
+                        <p class="terminal__line"><span class="terminal__prompt">$</span> whoami</p>
+                        <p class="terminal__line terminal__line--output">全栈工程师 / 开源贡献者 / 咖啡成瘾者</p>
+                        <p class="terminal__line"><span class="terminal__prompt">$</span> current_status</p>
+                        <p class="terminal__line terminal__line--output">正在把设计师的"简单改一下"翻译成 reality</p>
+                        <p class="terminal__line"><span class="terminal__prompt">$</span> favorite_stack</p>
+                        <p class="terminal__line terminal__line--output">["React", "Node", "Coffee", "Sarcasm"]</p>
+                        <p class="terminal__line"><span class="terminal__prompt">$</span> <span class="terminal__cursor">█</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 关于我：时间线叙事 -->
+    <section class="about" id="about">
+        <div class="about__container">
+            <h2 class="section__title">
+                <span class="title__icon">📖</span>
+                角色背景故事
+            </h2>
+            <div class="timeline">
+                <div class="timeline__item">
+                    <div class="timeline__marker">
+                        <span class="marker__year">2019</span>
+                    </div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">🎓 觉醒时刻</h3>
+                        <p class="timeline__text">
+                            在某次通宵调试后，于凌晨4:44分顿悟了闭包的奥秘。从此踏上前端修炼之路，手持Chrome DevTools，身披VS Code战袍。
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline__item">
+                    <div class="timeline__marker">
+                        <span class="marker__year">2021</span>
+                    </div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">🏢 副本开荒</h3>
+                        <p class="timeline__text">
+                            加入互联网大厂，经历从"这个需求很简单"到"怎么又要重构"的完整周期。掌握了在Deadline面前保持微笑的高级技能。
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline__item">
+                    <div class="timeline__marker">
+                        <span class="marker__year">2023</span>
+                    </div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">🌟 技能觉醒</h3>
+                        <p class="timeline__text">
+                            从CRUD工程师进化为架构思考者。开始理解"过早优化是万恶之源"的真正含义，并学会在代码审查时优雅地说"这部分可以优化"。
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline__item timeline__item--now">
+                    <div class="timeline__marker">
+                        <span class="marker__year">NOW</span>
+                    </div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">🚀 自由探索</h3>
+                        <p class="timeline__text">
+                            正在寻找新的冒险。相信好的代码像诗，好的架构像城市，好的产品像魔法。致力于创造让用户"哇"出来的数字体验。
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="personality__grid">
+                <div class="personality__card">
+                    <div class="card__icon">🎯</div>
+                    <h4 class="card__title">工作信条</h4>
+                    <p class="card__text">"先让它跑起来，再让它跑得快，最后让它好看——顺序不能乱"</p>
+                </div>
+                <div class="personality__card">
+                    <div class="card__icon">☕</div>
+                    <h4 class="card__title">能量来源</h4>
+                    <p class="card__text">深度烘焙咖啡 + 后摇音乐 + 凌晨无人打扰的宁静</p>
+                </div>
+                <div class="personality__card">
+                    <div class="card__icon">🎮</div>
+                    <h4 class="card__title">隐藏技能</h4>
+                    <p class="card__text">能用CSS画太极图，能用console.log调试人生，能用 sarcasm 化解一切尴尬</p>
+                </div>
+                <div class="personality__card">
+                    <div class="card__icon">🌱</div>
+                    <h4 class="card__title">当前修炼</h4>
+                    <p class="card__text">Rust（为了性能）、设计模式（为了优雅）、如何早睡（为了活久点）</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能展示：雷达图风格 -->
+    <section class="skills" id="skills">
+        <div class="skills__container">
+            <h2 class="section__title">
+                <span class="title__icon">🗡️</span>
+                装备与技能树
+            </h2>
+            <div class="skills__layout">
+                <div class="skills__main">
+                    <div class="skill__category">
+                        <h3 class="category__title">
+                            <span class="category__icon">⚔️</span>
+                            主战武器
+                        </h3>
+                        <div class="skill__bars">
+                            <div class="skill__bar">
+                                <div class="bar__info">
+                                    <span class="bar__name">React 生态系统</span>
+                                    <span class="bar__level">精通</span>
+                                </div>
+                                <div class="bar__track">
+                                    <div class="bar__fill" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill__bar">
+                                <div class="bar__info">
+                                    <span class="bar__name">TypeScript 黑魔法</span>
+                                    <span class="bar__level">精通</span>
+                                </div>
+                                <div class="bar__track">
+                                    <div class="bar__fill" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill__bar">
+                                <div class="bar__info">
+                                    <span class="bar__name">Node.js 后端</span>
+                                    <span class="bar__level">熟练</span>
+                                </div>
+                                <div class="bar__track">
+                                    <div class="bar__fill" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill__bar">
+                                <div class="bar__info">
+                                    <span class="bar__name">CSS 炼金术</span>
+                                    <span class="bar__level">精通</span>
+                                </div>
+                                <div class="bar__track">
+                                    <div class="bar__fill" style="width: 92%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill__category">
+                        <h3 class="category__title">
+                            <span class="category__icon">🛡️</span>
+                            辅助技能
+                        </h3>
+                        <div class="skill__tags skill__tags--advanced">
+                            <span class="skill__tag skill__tag--expert">Next.js</span>
+                            <span class="skill__tag skill__tag--expert">Vue 3</span>
+                            <span class="skill__tag skill__tag--expert">Tailwind</span>
+                            <span class="skill__tag skill__tag--proficient">GraphQL</span>
+                            <span class="skill__tag skill__tag--proficient">PostgreSQL</span>
+                            <span class="skill__tag skill__tag--proficient">Docker</span>
+                            <span class="skill__tag skill__tag--learning">Rust</span>
+                            <span class="skill__tag skill__tag--learning">WebAssembly</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skills__side">
+                    <div class="achievement__panel">
+                        <h3 class="panel__title">🏅 成就徽章</h3>
+                        <div class="achievement__list">
+                            <div class="achievement__item">
+                                <span class="achievement__icon">🌙</span>
+                                <span class="achievement__name">夜猫子勋章</span>
+                                <span class="achievement__desc">连续7天凌晨3点后提交代码</span>
+                            </div>
+                            <div class="achievement__item">
+                                <span class="achievement__icon">🔥</span>
+                                <span class="achievement__name">救火队长</span>
+                                <span class="achievement__desc">线上事故5分钟内定位并修复</span>
+                            </div>
+                            <div class="achievement__item">
+                                <span class="achievement__icon">🧹</span>
+                                <span class="achievement__name">代码洁癖</span>
+                                <span class="achievement__desc">保持1000+行代码零警告</span>
+                            </div>
+                            <div class="achievement__item">
+                                <span class="achievement__icon">📚</span>
+                                <span class="achievement__name">文档侠客</span>
+                                <span class="achievement__desc">写了比代码还长的注释</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="daily__routine">
+                        <h3 class="panel__title">⏰ 每日循环</h3>
+                        <div class="routine__item">
+                            <span class="routine__time">09:00</span>
+                            <span class="routine__activity">☕ 咖啡仪式 + 查看夜间告警</span>
+                        </div>
+                        <div class="routine__item">
+                            <span class="routine__time">10:00</span>
+                            <span class="routine__activity">💻 进入心流状态（勿扰模式ON）</span>
+                        </div>
+                        <div class="routine__item">
+                            <span class="routine__time">13:00</span>
+                            <span class="routine__activity">🍜 午餐 + 技术播客</span>
+                        </div>
+                        <div class="routine__item">
+                            <span class="routine__time">15:00</span>
+                            <span class="routine__activity">🎯 Code Review & 扯皮会议</span>
+                        </div>
+                        <div class="routine__item">
+                            <span class="routine__time">20:00</span>
+                            <span class="routine__activity">🌙 个人项目 / 开源贡献</span>
+                        </div>
+                        <div class="routine__item routine__item--warning">
+                            <span class="routine__time">02:00</span>
+                            <span class="routine__activity">😅 "这个bug修完就睡"</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目经历：卡片画廊 -->
+    <section class="projects" id="projects">
+        <div class="projects__container">
+            <h2 class="section__title">
+                <span class="title__icon">🗺️</span>
+                探险战绩
+            </h2>
+            <div class="projects__filter">
+                <button class="filter__btn filter__btn--active" data-filter="all">全部</button>
+                <button class="filter__btn" data-filter="web">Web应用</button>
+                <button class="filter__btn" data-filter="visual">可视化</button>
+                <button class="filter__btn" data-filter="tool">工具链</button>
+            </div>
+            <div class="projects__gallery">
+                <article class="project__card project__card--featured" data-category="web">
+                    <div class="card__visual">
+                        <div class="visual__placeholder visual__placeholder--gradient-1">🛒</div>
+                        <div class="visual__overlay">
+                            <span class="overlay__tag">史诗级</span>
+                        </div>
+                    </div>
+                    <div class="card__content">
+                        <div class="card__meta">
+                            <span class="meta__type">电商平台重构</span>
+                            <span class="meta__year">2023</span>
+                        </div>
+                        <h3 class="card__title">B2B 交易矩阵重构计划</h3>
+                        <p class="card__desc">
+                            将遗留jQuery系统迁移至现代化React架构，实现微前端部署。首屏加载时间从4.2s降至1.1s，转化率提升35%。
+                        </p>
+                        <div class="card__tech">
+                            <span class="tech__item">React</span>
+                            <span class="tech__item">Micro-FE</span>
+                            <span class="tech__item">SSR</span>
+                        </div>
+                        <div class="card__links">
+                            <a href="#" class="link__btn link__btn--primary">查看详情 →</a>
+                            <a href="#" class="link__btn">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project__card" data-category="visual">
+                    <div class="card__visual">
+                        <div class="visual__placeholder visual__placeholder--gradient-2">📊</div>
+                    </div>
+                    <div class="card__content">
+                        <div class="card__meta">
+                            <span class="meta__type">IoT可视化</span>
+                            <span class="meta__year">2022</span>
+                        </div>
+                        <h3 class="card__title">工业数据魔法镜</h3>
+                        <p class="card__desc">
+                            实时渲染万级数据点的WebGL大屏系统，支持4K多屏联动。曾连续运行72小时无内存泄漏，获得厂长"这很科幻"评价。
+                        </p>
+                        <div class="card__tech">
+                            <span class="tech__item">Vue 3</span>
+                            <span class="tech__item">WebGL</span>
+                            <span class="tech__item">WS</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project__card" data-category="tool">
+                    <div class="card__visual">
+                        <div class="visual__placeholder visual__placeholder--gradient-3">🛠️</div>
+                    </div>
+                    <div class="card__content">
+                        <div class="card__meta">
+                            <span class="meta__type">CLI工具</span>
+                            <span class="meta__year">2023</span>
+                        </div>
+                        <h3 class="card__title">代码生成器 3000</h3>
+                        <p class="card__desc">
+                            基于AST的自动化代码生成工具，将重复CRUD开发时间从2天缩短至2小时。团队内部使用，减少键盘磨损30%。
+                        </p>
+                        <div class="card__tech">
+                            <span class="tech__item">Node</span>
+                            <span class="tech__item">AST</span>
+                            <span class="tech__item">CLI</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project__card" data-category="web">
+                    <div class="card__visual">
+                        <div class="visual__placeholder visual__placeholder--gradient-4">🎨</div>
+                    </div>
+                    <div class="card__content">
+                        <div class="card__meta">
+                            <span class="meta__type">设计系统</span>
+                            <span class="meta__year">2022</span>
+                        </div>
+                        <h3 class="card__title">像素炼金术 DS</h3>
+                        <p class="card__desc">
+                            跨团队的React组件库，包含60+原子组件和完整设计令牌。让设计师和开发者停止了"这个蓝是哪个蓝"的战争。
+                        </p>
+                        <div class="card__tech">
+                            <span class="tech__item">Storybook</span>
+                            <span class="tech__item">Tokens</span>
+                            <span class="tech__item">A11y</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式：召唤祭坛 -->
+    <section class="contact" id="contact">
+        <div class="contact__container">
+            <h2 class="section__title">
+                <span class="title__icon">📡</span>
+                建立连接
+            </h2>
+            <div class="contact__altar">
+                <div class="altar__main">
+                    <p class="altar__subtitle">准备好开始新的冒险了吗？</p>
+                    <h3 class="altar__cta">让我们创造一些<br><span class="highlight">了不起的东西</span></h3>
+                    
+                    <form class="contact__form" id="contactForm">
+                        <div class="form__row">
+                            <div class="form__group">
+                                <label class="form__label">你的称号</label>
+                                <input type="text" class="form__input" placeholder="怎么称呼你？" required>
+                            </div>
+                            <div class="form__group">
+                                <label class="form__label">魔法信标（邮箱）</label>
+                                <input type="email" class="form__input" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+                        <div class="form__group">
+                            <label class="form__label">委托内容</label>
+                            <select class="form__select">
+                                <option>🚀 全新项目开发</option>
+                                <option>🔧 系统重构优化</option>
+                                <option>👨‍🏫 技术咨询顾问</option>
+                                <option>☕ 单纯想聊聊</option>
+                            </select>
+                        </div>
+                        <div class="form__group">
+                            <label class="form__label">详细需求</label>
+                            <textarea class="form__textarea" rows="4" placeholder="描述你的愿景，或者随便写点什么..."></textarea>
+                        </div>
+                        <button type="submit" class="form__submit">
+                            <span class="submit__text">发送讯息</span>
+                            <span class="submit__icon">→</span>
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="altar__side">
+                    <div class="contact__channels">
+                        <h4 class="channels__title">或直接召唤</h4>
+                        <a href="mailto:zhangsan@example.com" class="channel__link channel__link--email">
+                            <span class="channel__icon">✉️</span>
+                            <div class="channel__info">
+                                <span class="channel__name">电子邮件</span>
+                                <span class="channel__value">zhangsan@example.com</span>
+                            </div>
+                        </a>
+                        <a href="https://github.com/zhangsan" target="_blank" class="channel__link channel__link--github">
+                            <span class="channel__icon">🐙</span>
+                            <div class="channel__info">
+                                <span class="channel__name">GitHub</span>
+                                <span class="channel__value">@zhangsan</span>
+                            </div>
+                        </a>
+                        <a href="#" class="channel__link channel__link--twitter">
+                            <span class="channel__icon">🐦</span>
+                            <div class="channel__info">
+                                <span class="channel__name">Twitter</span>
+                                <span class="channel__value">@zhangsan_dev</span>
+                            </div>
+                        </a>
+                        <a href="#" class="channel__link channel__link--wechat">
+                            <span class="channel__icon">💬</span>
+                            <div class="channel__info">
+                                <span class="channel__name">微信</span>
+                                <span class="channel__value">扫码添加</span>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <div class="availability__card">
+                        <div class="availability__status">
+                            <span class="status__indicator status__indicator--available"></span>
+                            <span class="status__text">当前可接新项目</span>
+                        </div>
+                        <p class="availability__note">通常会在24小时内回复，除非我在和bug搏斗</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__brand">
+                <span class="brand__logo">⚡</span>
+                <span class="brand__text">张三.Dev</span>
+            </div>
+            <p class="footer__quote">"Talk is cheap. Show me the code." —— 但请先付定金</p>
+            <div class="footer__links">
+                <a href="#" class="footer__link">简历 PDF</a>
+                <a href="#" class="footer__link">技术博客</a>
+                <a href="#" class="footer__link">RSS</a>
+            </div>
+            <p class="footer__copyright">© 2024 使用 ❤️ 和过量咖啡因构建</p>
+        </div>
+    </footer>
+
+    <script>
+        // 简单的粒子效果
+        const particlesContainer = document.getElementById('particles');
+        for (let i = 0; i < 50; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.top = Math.random() * 100 + '%';
+            particle.style.animationDelay = Math.random() * 20 + 's';
+            particle.style.animationDuration = (15 + Math.random() * 10) + 's';
+            particlesContainer.appendChild(particle);
+        }
+
+        // 移动端导航切换
+        document.getElementById('navToggle').addEventListener('click', function() {
+            document.querySelector('.nav__menu').classList.toggle('nav__menu--open');
+        });
+
+        // 项目筛选
+        document.querySelectorAll('.filter__btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.filter__btn').forEach(b => b.classList.remove('filter__btn--active'));
+                this.classList.add('filter__btn--active');
+                const filter = this.dataset.filter;
+                document.querySelectorAll('.project__card').forEach(card => {
+                    if (filter === 'all' || card.dataset.category === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // 表单提交
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('✨ 讯息已发送至数字虚空！我会尽快回复你。');
+        });
+    </script>
+</body>
+</html>
